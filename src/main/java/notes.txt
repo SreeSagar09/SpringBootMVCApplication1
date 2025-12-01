@@ -1,0 +1,10 @@
+A Program to show simple spring boot mvc application:
+Programs:
+* SpringBootMVCApplication1Application.java
+* AppController.java
+Notes:
+Output:
+http://localhost:8080/SpringBootMVCApplication1/app/homePage
+http://localhost:8080/SpringBootMVCApplication1/app/page1
+http://localhost:8080/SpringBootMVCApplication1/app/page2
+http://localhost:8080/SpringBootMVCApplication1/app/page3
